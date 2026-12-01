@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Princesa Diana — Portal de Mujeres lideresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .slide-fade {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- 1. TOP BAR BLANCA CORPORATIVA -->
+  <div class="bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-heading font-extrabold text-xl md:text-2xl text-[#1e3a8a] tracking-tight">lideresas</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Portal Web</span>
+          </div>
+          <p class="text-[11px] font-semibold text-[#2575e6] italic -mt-0.5">inspiramos liderazgo y servicio</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">🎓</span>
+          <span>Master en Docencia Universitaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. BARRA DE NAVEGACIÓN AZUL REY -->
+  <header class="sticky top-0 z-40 bg-[#2575e6] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <nav class="flex items-center gap-5 text-xs md:text-sm font-semibold">
+        <a href="index.html" class="text-white/90 hover:text-white transition">← Inicio</a>
+        
+      </nav>
+
+      <!-- Herramientas de exposición -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          onclick="downloadPPTX()"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          ⬇ PPTX
+        </button>
+        <button
+          onclick="openPresentation()"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          Diapositivas (5)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO CON IMAGEN DE FONDO VISIBLE + INVESTIGADO POR -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#1e40af] text-white">
+    <img
+      src="slider/slide3.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-85"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f2954]/85 via-[#173668]/45 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Columna Izquierda: Título + Investigado por -->
+        <div class="lg:col-span-7 space-y-6">
+          <p class="font-heading text-sm sm:text-base font-semibold uppercase tracking-widest text-blue-100">
+            Un liderazgo basado en la empatía y el servicio
+          </p>
+          <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black text-[#facc15] uppercase leading-tight drop-shadow-xs">
+            La Princesa Diana
+          </h1>
+          <div class="w-44 h-1 bg-[#14b8a6] rounded-full"></div>
+
+          <!-- APARTADO INVESTIGADO POR -->
+          <div class="inline-flex flex-col sm:flex-row items-center gap-5 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-[#facc15] shadow-xl bg-blue-900 shrink-0 flex items-center justify-center">
+              <img
+                src="fotos/manuel.jpg"
+                onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-3xl text-white\'>MA</span>'"
+                alt="Lic. Manuel de Jesús Alas"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="text-center sm:text-left">
+              <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#5eead4]">
+                Investigado por:
+              </span>
+              <p class="font-heading text-xl sm:text-2xl font-extrabold text-white mt-1 leading-snug">
+                Lic. Manuel de Jesús Alas
+              </p>
+              <p class="text-xs sm:text-sm text-blue-100 mt-1">Master en Docencia Universitaria</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Fotografía completa de Diana -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/30 shadow-2xl bg-blue-950/50 p-2 backdrop-blur-xs inline-block">
+            <img
+              src="lider/diana.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-72 h-64 flex items-center justify-center bg-blue-900 text-white font-heading font-bold text-2xl rounded-xl\'>La Princesa Diana</div>'"
+              alt="La Princesa Diana"
+              class="w-auto max-w-full max-h-[420px] h-auto object-contain rounded-xl mx-auto block"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTENIDO ACADÉMICO ESTRUCTURADO -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+
+    <section class="bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8 space-y-4">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">★</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Nota Biográfica</h2>
+      </div>
+      <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+        <strong>Diana Frances Spencer</strong> nació el 1 de julio de 1961 en Sandringham, Inglaterra, y falleció el 31 de agosto de 1997 en París, Francia. En 1981 contrajo matrimonio con el príncipe Carlos y fue madre de los príncipes Guillermo y Enrique. Fue reconocida mundialmente por su compromiso humanitario y su cercanía con los sectores más vulnerables.
+      </p>
+      <div class="pt-2">
+        <p class="text-xs font-bold uppercase tracking-wider text-[#2575e6] mb-2">Hitos clave (haz clic en cada fecha):</p>
+        <div class="flex flex-wrap gap-2" id="timelineBtns"></div>
+        <div id="timelineInfo" class="mt-3 bg-white border border-blue-200 rounded-xl px-4 py-3 text-sm text-slate-700 font-semibold shadow-2xs"></div>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">1</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Tipos de Liderazgo Ejercidos</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-slate-900 bg-[#f5b800] px-3 py-0.5 rounded-full">Impacto Social</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Transformacional</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Promovió cambios profundos en la percepción social sobre temas sensibles como el VIH/SIDA y las minas antipersonales.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#14b8a6] px-3 py-0.5 rounded-full">Acción Humanitaria</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Servicial</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Utilizó su posición e influencia internacional para visibilizar y ayudar directamente a personas necesitadas.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#2575e6] px-3 py-0.5 rounded-full">Cercanía Humana</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Empático</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Se acercaba sin barreras protocolarias a las personas vulnerables, escuchando sus historias y necesidades reales.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">2</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Modelo Teórico que la Explica</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-2xl border-l-4 border-[#2575e6] bg-slate-50 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">J. M. Burns / B. Bass</p>
+          <h3 class="font-heading font-bold text-slate-900 text-xl">Liderazgo Transformacional</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Es el modelo que mejor explica su actuación, porque utilizó su influencia pública para generar conciencia social, motivar a otras personas y promover cambios positivos en la sociedad.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#14b8a6] bg-slate-50 space-y-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#0d9488]">Bienestar Colectivo</p>
+          <h3 class="font-heading font-bold text-slate-900 text-xl">Liderazgo Humano y Servicial</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Se relaciona con la capacidad de inspirar, influir positivamente y promover valores solidarios por encima de la autoridad formal de un cargo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">3</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Habilidades y Cualidades Desarrolladas</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-4">
+          <div>
+            <h3 class="font-heading font-bold text-slate-900 text-lg mb-2">Habilidades</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1d4ed8]">Comunicación</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1d4ed8]">Carisma</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1d4ed8]">Sensibilidad humana</span>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600 pt-1">
+            <li><strong class="text-slate-800">Comunicación:</strong> Utilizaba su influencia para transmitir mensajes de conciencia social.</li>
+            <li><strong class="text-slate-800">Carisma:</strong> Tenía facilidad natural para conectar emocionalmente con las personas.</li>
+            <li><strong class="text-slate-800">Sensibilidad humana:</strong> Demostraba cercanía, calidez y respeto en cada encuentro.</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-4">
+          <div>
+            <h3 class="font-heading font-bold text-slate-900 text-lg mb-2">Cualidades</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-[#0f766e]">Empatía</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-[#0f766e]">Solidaridad</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-[#0f766e]">Compromiso social</span>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600 pt-1">
+            <li><strong class="text-slate-800">Empatía:</strong> Comprendía el sufrimiento y las necesidades de otras personas.</li>
+            <li><strong class="text-slate-800">Solidaridad:</strong> Apoyaba a personas enfermas, niños y comunidades vulnerables.</li>
+            <li><strong class="text-slate-800">Compromiso social:</strong> Defendía causas humanitarias globales con determinación.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+      <div class="md:col-span-5 bg-[#2575e6] text-white rounded-2xl p-6 flex flex-col justify-center">
+        <p class="text-xs uppercase tracking-widest text-[#facc15] font-extrabold mb-2">Frase Emblemática</p>
+        <blockquote class="font-heading text-base leading-relaxed font-semibold">
+          “Un verdadero líder no es quien busca ser admirado, sino quien utiliza su influencia para ayudar a los demás.”
+        </blockquote>
+      </div>
+      <div class="md:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-6 space-y-2">
+        <p class="text-xs uppercase tracking-wider text-slate-500 font-bold">Referencias Bibliográficas</p>
+        <ul class="list-disc list-inside text-xs md:text-sm text-slate-600 space-y-1.5 pt-1">
+          <li>The Royal Family. (s. f.). <em>Diana, Princess of Wales</em>.</li>
+          <li>Biography.com. (s. f.). <em>Princess Diana: Biography, British Princess, Humanitarian</em>.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#1e3a8a] text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-100">
+      <p class="font-semibold text-white">Investigado por: Lic. Manuel de Jesús Alas · Master en Docencia Universitaria</p>
+      <a href="index.html" class="bg-white/15 hover:bg-white/25 text-white font-bold px-4 py-2 rounded-full transition">← Volver al Portal</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DIAPOSITIVAS -->
+  <div id="presentationModal" class="fixed inset-0 z-50 hidden bg-slate-950/95 text-slate-900 flex flex-col justify-between p-3 md:p-5 gap-3">
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-3 text-white shrink-0">
+      <div>
+        <p class="text-xs md:text-sm text-[#facc15] font-bold">Investigado por: Lic. Manuel de Jesús Alas · Master en Docencia Universitaria</p>
+        <p id="slideIndicator" class="text-sm md:text-base font-bold">Diapositiva 1 de 5</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button onclick="downloadPPTX()" class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          ⬇ Descargar PPTX
+        </button>
+        <button onclick="closePresentation()" class="bg-white/15 hover:bg-white/25 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          Cerrar (Esc)
+        </button>
+      </div>
+    </div>
+
+    <div class="w-[96vw] max-w-[1440px] flex-1 mx-auto bg-white rounded-2xl shadow-2xl p-6 md:p-12 lg:p-14 overflow-y-auto flex flex-col justify-center slide-fade" id="slideContent"></div>
+
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex items-center justify-between text-white shrink-0">
+      <button onclick="prevSlide()" id="prevBtn" class="bg-white/15 hover:bg-white/25 disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        ← Anterior
+      </button>
+      <div class="flex gap-2.5" id="slideDots"></div>
+      <button onclick="nextSlide()" id="nextBtn" class="bg-[#14b8a6] hover:bg-[#0d9488] disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const milestones = [
+      { year: '1961', title: 'Nacimiento', text: '1 de julio de 1961: Nace Diana Frances Spencer en Sandringham, Inglaterra.' },
+      { year: '1981', title: 'Princesa de Gales', text: 'Contrae matrimonio con el príncipe Carlos y tiene a los príncipes Guillermo y Enrique.' },
+      { year: '1987', title: 'Causa VIH/SIDA', text: 'Transforma la percepción social mundial al estrechar la mano de pacientes con VIH sin guantes.' },
+      { year: '1997', title: 'Minas Antipersonales', text: 'Impulsa la campaña humanitaria contra las minas antipersonales en Angola y Bosnia.' },
+      { year: '1997', title: 'Legado Humano', text: '31 de agosto de 1997: Fallece en París, dejando un referente eterno de empatía y servicio.' }
+    ];
+
+    let activeMilestone = 0;
+    function renderTimeline() {
+      const btns = document.getElementById('timelineBtns');
+      const info = document.getElementById('timelineInfo');
+      btns.innerHTML = milestones.map((m, idx) => `
+        <button onclick="selectMilestone(${idx})" class="px-3.5 py-1.5 rounded-full text-xs font-bold transition ${
+          idx === activeMilestone ? 'bg-[#2575e6] text-white shadow-sm' : 'bg-white border border-slate-200 text-slate-600 hover:bg-blue-50'
+        }">${m.year}</button>
+      `).join('');
+      info.textContent = milestones[activeMilestone].text;
+    }
+    function selectMilestone(idx) { activeMilestone = idx; renderTimeline(); }
+    renderTimeline();
+
+    const slides = [
+      `
+        <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-14 py-4">
+          <div class="shrink-0 bg-slate-50 p-3 rounded-3xl border-2 border-[#2575e6] shadow-xl flex items-center justify-center">
+            <img
+              src="lider/diana.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-56 h-64 flex items-center justify-center font-heading font-black text-2xl text-[#2575e6]\'>La Princesa Diana</div>'"
+              alt="La Princesa Diana"
+              class="w-auto max-w-[260px] md:max-w-[300px] max-h-[360px] h-auto object-contain rounded-2xl"
+            />
+          </div>
+          <div class="space-y-6 text-center md:text-left flex-1">
+            <span class="inline-block text-xs md:text-sm font-bold uppercase tracking-widest text-[#2575e6] bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full">
+              Portal de Mujeres lideresas
+            </span>
+            <h1 class="font-heading text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+              Análisis del Perfil de Lideresa:<br/>
+              <span class="text-[#2575e6]">La Princesa Diana</span>
+            </h1>
+            <div class="pt-5 border-t border-slate-200">
+              <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 inline-flex items-center gap-4 text-left">
+                <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-[#f5b800] bg-blue-100 shrink-0 flex items-center justify-center shadow">
+                  <img src="fotos/manuel.jpg" onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-xl text-[#2575e6]\'>MA</span>'" alt="Lic. Manuel de Jesús Alas" class="w-full h-full object-cover object-top" />
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-[#2575e6] font-bold">Investigado por:</p>
+                  <p class="font-heading text-lg md:text-xl font-bold text-slate-800 mt-0.5">Lic. Manuel de Jesús Alas</p>
+                  <p class="text-xs md:text-sm font-semibold text-slate-500 mt-1">Master en Docencia Universitaria</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Sección 1</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Nota Biográfica y Tipos de Liderazgo</h2>
+          </div>
+          <div class="flex flex-col md:flex-row items-center gap-6 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+            <img src="lider/diana.jpg" onerror="this.style.display='none'" alt="Princesa Diana" class="w-auto max-h-44 rounded-xl object-contain border border-slate-300 shrink-0 shadow-sm" />
+            <p class="text-slate-700 text-lg md:text-xl leading-relaxed">
+              <strong>Diana Frances Spencer</strong> (1961–1997) fue reconocida mundialmente por su compromiso humanitario y su cercanía con los sectores más vulnerables.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Transformacional</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Promovió cambios en la percepción social sobre el VIH/SIDA y las minas antipersonales.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Servicial</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Utilizó su posición e influencia para ayudar directamente a personas necesitadas.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Empático</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Se acercaba a las personas y escuchaba sus necesidades sin barreras.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-10">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Cronología Histórica</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Línea de Tiempo: Hitos Principales</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+            ${milestones.map(m => `
+              <div class="flex flex-col items-center text-center bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+                <span class="w-16 h-16 rounded-full bg-[#2575e6] text-white font-heading font-black text-base flex items-center justify-center shadow-md mb-4">${m.year}</span>
+                <h3 class="font-heading font-bold text-slate-900 text-base">${m.title}</h3>
+                <p class="text-sm text-slate-600 mt-2">${m.text}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Sección 2</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Modelo Teórico de Liderazgo</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="p-8 rounded-2xl border-l-8 border-[#2575e6] bg-slate-50 space-y-3">
+              <p class="text-xs font-bold uppercase text-[#2575e6]">J. M. Burns / B. Bass</p>
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Liderazgo Transformacional</h3>
+              <p class="text-base md:text-lg text-slate-600 leading-relaxed">Utilizó su influencia para generar conciencia social, motivar a otras personas y promover cambios reales en la sociedad.</p>
+            </div>
+            <div class="p-8 rounded-2xl border-l-8 border-[#14b8a6] bg-slate-50 space-y-3">
+              <p class="text-xs font-bold uppercase text-[#0d9488]">Impacto Humano</p>
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Bienestar Colectivo</h3>
+              <p class="text-base md:text-lg text-slate-600 leading-relaxed">Demostró que el liderazgo radica en influir positivamente en la vida de los demás.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Sección 3</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Habilidades y Cualidades Desarrolladas</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-slate-900">Habilidades</h3>
+              <ul class="space-y-3 text-base md:text-lg text-slate-700">
+                <li><strong>Comunicación:</strong> Transmitía mensajes de conciencia social.</li>
+                <li><strong>Carisma:</strong> Facilidad natural para conectar con las personas.</li>
+                <li><strong>Sensibilidad humana:</strong> Cercanía y respeto hacia cada individuo.</li>
+              </ul>
+            </div>
+            <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-slate-900">Cualidades</h3>
+              <ul class="space-y-3 text-base md:text-lg text-slate-700">
+                <li><strong>Empatía:</strong> Comprendía el sufrimiento de otras personas.</li>
+                <li><strong>Solidaridad:</strong> Apoyaba a enfermos, niños y comunidades vulnerables.</li>
+                <li><strong>Compromiso social:</strong> Defendía causas humanitarias globales.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      `
+    ];
+
+    let currentSlide = 0;
+    function openPresentation() { currentSlide = 0; document.getElementById('presentationModal').classList.remove('hidden'); renderSlide(); }
+    function closePresentation() { document.getElementById('presentationModal').classList.add('hidden'); }
+    function renderSlide() {
+      const container = document.getElementById('slideContent');
+      container.classList.remove('slide-fade'); void container.offsetWidth; container.classList.add('slide-fade');
+      container.innerHTML = slides[currentSlide];
+      document.getElementById('slideIndicator').textContent = `Diapositiva ${currentSlide + 1} de ${slides.length}`;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === slides.length - 1;
+      document.getElementById('slideDots').innerHTML = slides.map((_, i) => `<span class="w-3 h-3 rounded-full ${i === currentSlide ? 'bg-[#facc15]' : 'bg-white/30'}"></span>`).join('');
+    }
+    function nextSlide() { if (currentSlide < slides.length - 1) { currentSlide++; renderSlide(); } }
+    function prevSlide() { if (currentSlide > 0) { currentSlide--; renderSlide(); } }
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('presentationModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key === 'Escape') closePresentation();
+    });
+
+    function downloadPPTX() {
+      if (typeof PptxGenJS === 'undefined') return alert('Conéctate a internet para generar el archivo PowerPoint.');
+      const pptx = new PptxGenJS();
+      pptx.layout = 'LAYOUT_16x9';
+      const BLUE = '2575E6', SLATE = '1E293B';
+      const s1 = pptx.addSlide();
+      s1.background = { color: BLUE };
+      s1.addShape(pptx.ShapeType.rect, { x: 0.6, y: 0.6, w: 8.8, h: 4.4, fill: { color: 'FFFFFF' } });
+      s1.addText('Análisis del Perfil de Lideresa:\nLa Princesa Diana', { x: 1.0, y: 1.2, w: 8.0, h: 1.4, fontSize: 28, bold: true, color: SLATE });
+      s1.addText('Investigado por: Lic. Manuel de Jesús Alas · Master en Docencia Universitaria', { x: 1.0, y: 3.3, w: 8.0, h: 0.4, fontSize: 13, bold: true, color: BLUE });
+      pptx.writeFile({ fileName: 'Liderazgo_Princesa_Diana_Manuel_Alas.pptx' });
+    }
+  </script>
+</body>
+</html>

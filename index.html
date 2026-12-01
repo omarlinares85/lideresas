@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Mujeres Lideresas — Liderazgo y Gestión Universitaria</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .slide-fade {
+      animation: fadeSlide 0.5s ease-out;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateX(14px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- 1. TOP BAR BLANCA CORPORATIVA -->
+  <div class="bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      
+      <!-- Marca -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-heading font-extrabold text-xl md:text-2xl text-[#1e3a8a] tracking-tight">Lideresas</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Portal Web</span>
+          </div>
+          <p class="text-[11px] font-semibold text-[#2575e6] italic -mt-0.5">inspiramos liderazgo y servicio</p>
+        </div>
+      </a>
+
+      <!-- Datos de cátedra a la derecha -->
+      <div class="hidden md:flex items-center gap-7 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">✉</span>
+          <span>Liderazgo y Gestión Universitaria</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">🎓</span>
+          <span>Compendio Académico de Clase</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 2. BARRA DE NAVEGACIÓN AZUL REY CON LOS 9 BOTONES -->
+  <header class="sticky top-0 z-40 bg-[#2575e6] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      
+      <!-- Inicio -->
+      <nav class="flex items-center gap-6 text-xs md:text-sm font-semibold shrink-0">
+        <a href="index.html" class="text-white border-b-2 border-[#facc15] pb-0.5">Inicio</a>
+      </nav>
+
+      <!-- Botones tipo píldora (7 listas + 2 adicionales = 9 botones) -->
+      <div class="flex flex-wrap items-center gap-2">
+        <a
+          href="calcuta.html"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Madre Teresa
+        </a>
+        <a
+          href="diana.html"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Princesa Diana
+        </a>
+        <a
+          href="sorjuana.html"
+          class="bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Sor Juana Inés
+        </a>
+        <a
+          href="rigoberta.html"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Rigoberta Menchú
+        </a>
+        <a
+          href="hipatia.html"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Hipatia
+        </a>
+        <a
+          href="antonia.html"
+          class="bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          Antonia Navarro
+        </a>
+        <a
+          href="mariaisabel.html"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-3.5 py-1.5 rounded-full shadow-sm transition"
+        >
+          María Isabel Rodríguez
+        </a>
+
+        <!-- 2 Botones adicionales para las próximas exposiciones -->
+        <a
+          href="lideresa8.html"
+          class="bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-xs px-3.5 py-1.5 rounded-full transition"
+        >
+          Lideresa 8
+        </a>
+        <a
+          href="lideresa9.html"
+          class="bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold text-xs px-3.5 py-1.5 rounded-full transition"
+        >
+          Lideresa 9
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 3. HERO SLIDER CON ALTURA FIJA -->
+  <section id="heroSection" class="relative overflow-hidden bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#1e40af] text-white">
+    
+    <!-- Imagen de fondo dinámica del Slide -->
+    <img
+      id="heroBgImage"
+      src=""
+      alt=""
+      class="absolute inset-0 w-full h-full object-cover object-center transition-all duration-700"
+      onerror="this.style.display='none'"
+    />
+
+    <!-- Capa azul degradada: oscura a la izquierda para lectura y transparente a la derecha para lucir la foto -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f2954]/85 via-[#173668]/45 to-transparent"></div>
+
+    <!-- Contenido del Slide con ALTURA FIJA -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      <div id="heroSliderContent" class="h-[540px] md:h-[580px] py-12 flex items-center"></div>
+    </div>
+
+    <!-- Flechas laterales -->
+    <button
+      onclick="prevSlide()"
+      aria-label="Anterior"
+      class="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white items-center justify-center backdrop-blur-xs transition"
+    >
+      ❮
+    </button>
+    <button
+      onclick="nextSlide()"
+      aria-label="Siguiente"
+      class="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white items-center justify-center backdrop-blur-xs transition"
+    >
+      ❯
+    </button>
+
+    <!-- Indicadores circulares inferiores -->
+    <div class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5" id="heroDots"></div>
+  </section>
+
+  <!-- 4. SECCIÓN DE PERFILES INDIVIDUALES DE MUJERES LIDERESAS -->
+  <section id="directorio" class="py-16 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#2575e6]">Exposiciones Individuales</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-slate-900">
+          Mujeres Líderes Analizadas en Clase
+        </h2>
+        <div class="w-16 h-1 bg-[#14b8a6] mx-auto rounded-full mt-2"></div>
+        <p class="text-sm md:text-base text-slate-600 pt-2">
+          Cada lideresa cuenta con su propia página web completa, presentación en pantalla completa y exportación a PowerPoint.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Tarjeta 1: Madre Teresa de Calcuta -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/madre.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1e3a8a] to-[#2575e6] text-white font-heading font-bold text-2xl\'>Madre Teresa</div>'"
+                alt="Madre Teresa de Calcuta"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo de Servicio
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                Madre Teresa de Calcuta
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Omar Alberto Linares
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Fundadora de las Misioneras de la Caridad y Premio Nobel de la Paz. Ejemplo de liderazgo servicial, carismático y ejemplar en más de 130 países.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="calcuta.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: La Princesa Diana -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/diana.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1d4ed8] to-[#3b82f6] text-white font-heading font-bold text-2xl\'>Princesa Diana</div>'"
+                alt="La Princesa Diana"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Transformacional
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                La Princesa Diana
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Manuel de Jesús Alas Díaz
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Referente humanitario global que transformó la conciencia social frente al VIH/SIDA y las minas antipersonales mediante la empatía y el servicio.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="diana.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Sor Juana Inés de la Cruz -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/juana.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#173668] to-[#2575e6] text-white font-heading font-bold text-2xl text-center px-4\'>Sor Juana Inés de la Cruz</div>'"
+                alt="Sor Juana Inés de la Cruz"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Visionario
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                Sor Juana Inés de la Cruz
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Juliana Peralta Ibarra
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Escritora, poeta y pensadora de la Nueva España que desafió su época defendiendo el derecho de las mujeres al estudio y al conocimiento.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="sorjuana.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4: Rigoberta Menchú -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/rigoberta.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1e3a8a] to-[#2575e6] text-white font-heading font-bold text-2xl text-center px-4\'>Rigoberta Menchú</div>'"
+                alt="Rigoberta Menchú"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Democrático y Social
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                Rigoberta Menchú
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Jericka Yamileth Lúe
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Líder indígena guatemalteca y Premio Nobel de la Paz 1992, defensora de los derechos humanos, la justicia social y los pueblos indígenas.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="rigoberta.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 5: Hipatia de Alejandría -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/hipatia.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1e3a8a] to-[#2575e6] text-white font-heading font-bold text-2xl text-center px-4\'>Hipatia de Alejandría</div>'"
+                alt="Hipatia de Alejandría"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Intelectual y Ético
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                Hipatia de Alejandría
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Ana Luz López de Campos
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Filósofa, matemática y astrónoma neoplatónica; directora de la escuela filosófica alejandrina y símbolo histórico del pensamiento racional libre.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="hipatia.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 6: Antonia Navarro Huezo -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/antonia.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1e3a8a] to-[#2575e6] text-white font-heading font-bold text-2xl text-center px-4\'>Antonia Navarro Huezo</div>'"
+                alt="Antonia Navarro Huezo"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Ejemplarizante y Visionario
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                Antonia Navarro Huezo
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Ing. Kevin Eduardo Pérez Hernández
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Ingeniera topográfica, científica y maestra salvadoreña; primera mujer con título universitario en Centroamérica y primera ingeniera graduada en Iberoamérica.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="antonia.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 7: María Isabel Rodríguez -->
+        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="bg-slate-100 overflow-hidden relative flex items-center justify-center p-2">
+              <img
+                src="lider/mariaisabel.jpg"
+                onerror="this.parentElement.innerHTML='<div class=\'w-full h-56 flex items-center justify-center bg-gradient-to-br from-[#1e3a8a] to-[#2575e6] text-white font-heading font-bold text-2xl text-center px-4\'>María Isabel Rodríguez</div>'"
+                alt="María Isabel Rodríguez"
+                class="w-auto max-w-full max-h-72 h-auto object-contain group-hover:scale-105 transition duration-500 rounded-lg"
+              />
+              <span class="absolute top-3 left-3 bg-[#f5b800] text-slate-900 text-[11px] font-extrabold uppercase tracking-wide px-3 py-1 rounded-sm shadow">
+                Liderazgo Transformacional
+              </span>
+            </div>
+            <div class="p-6 space-y-3">
+              <h3 class="font-heading text-xl font-bold text-slate-900 group-hover:text-[#2575e6] transition">
+                María Isabel Rodríguez
+              </h3>
+              <p class="text-xs font-semibold text-[#14b8a6] uppercase tracking-wider">
+                Investigado por: Lic. Wilber López
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Médica, docente e investigadora salvadoreña; primera mujer rectora de la UES (1999–2007), Ministra de Salud (2009–2014) y Heroína de la Salud Pública de las Américas.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a
+              href="mariaisabel.html"
+              class="block w-full text-center bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs uppercase tracking-wider py-3 rounded-md transition shadow-xs"
+            >
+              Explorar biografía completa →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECCIÓN DE ENFOQUES TEÓRICOS DEL PORTAL -->
+  <section class="py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2">
+          <div class="w-10 h-10 rounded-lg bg-[#2575e6] text-white font-bold flex items-center justify-center">01</div>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Liderazgo de Servicio</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Basado en Robert K. Greenleaf: priorizar la dignidad y necesidades de los demás por encima de la autoridad jerárquica.
+          </p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2">
+          <div class="w-10 h-10 rounded-lg bg-[#14b8a6] text-white font-bold flex items-center justify-center">02</div>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Liderazgo Transformacional</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Basado en Burns y Bass: inspirar cambios culturales profundos y elevar la conciencia moral colectiva.
+          </p>
+        </div>
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50/60 space-y-2">
+          <div class="w-10 h-10 rounded-lg bg-[#f5b800] text-slate-900 font-bold flex items-center justify-center">03</div>
+          <h3 class="font-heading font-bold text-lg text-slate-900">Liderazgo Visionario</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Movilizar hacia nuevas posibilidades mediante el pensamiento crítico, la autonomía intelectual y la voz propia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1e3a8a] text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-100">
+      <p class="font-semibold text-white">Portal de Mujeres Lideresas · Liderazgo y Gestión Universitaria</p>
+      <p>Compilación académica interactiva de perfiles de liderazgo femenino</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE INFERIOR DERECHO -->
+  <a
+    href="#directorio"
+    class="fixed bottom-5 right-5 z-30 bg-white hover:bg-blue-50 text-slate-800 border border-slate-200 shadow-lg rounded-full px-4 py-2.5 flex items-center gap-2 text-xs font-bold transition"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-[#14b8a6]"></span>
+    <span>Ver todas las lideresas</span>
+  </a>
+
+  <script>
+    const slides = [
+      {
+        fondoImagen: 'slider/slide1.jpg',
+        linea1: 'El liderazgo femenino tiene',
+        linea2: 'un impacto extraordinario',
+        destacado: 'QUE TRANSFORMA COMUNIDADES\nCON EMPATÍA Y SERVICIO',
+        descripcion: 'Explore las biografías, modelos teóricos y cualidades de las mujeres líderes presentadas en la asignatura Liderazgo y Gestión Universitaria.',
+        botonTexto: 'Explorar perfiles de lideresas',
+        botonUrl: '#directorio'
+      },
+      {
+        fondoImagen: 'slider/slide2.jpg',
+        linea1: 'Servicio a la comunidad',
+        linea2: 'Madre Teresa de Calcuta',
+        destacado: 'UN LIDERAZGO BASADO EN EL SERVICIO,\nLA HUMILDAD Y LA ENTREGA',
+        descripcion: 'Fundadora de las Misioneras de la Caridad y Premio Nobel de la Paz. Su coherencia moral movilizó a miles de voluntarios en más de 130 países.',
+        botonTexto: 'Abrir página de Madre Teresa',
+        botonUrl: 'calcuta.html'
+      },
+      {
+        fondoImagen: 'slider/slide3.jpg',
+        linea1: 'Ejemplo de humildad',
+        linea2: 'La Princesa Diana',
+        destacado: 'INFLUENCIA HUMANITARIA QUE ROMPIÓ\nBARRERAS Y ESTIGMAS SOCIALES',
+        descripcion: 'Liderazgo transformacional y empático que generó conciencia mundial frente al VIH/SIDA y la erradicación de minas antipersonales.',
+        botonTexto: 'Abrir página de Princesa Diana',
+        botonUrl: 'diana.html'
+      },
+      {
+        fondoImagen: 'slider/slide4.jpg',
+        linea1: 'Pensamiento crítico',
+        linea2: 'Sor Juana Inés de la Cruz',
+        destacado: 'UNA VOZ VISIONARIA QUE DESAFIÓ\nSU ÉPOCA POR EL CONOCIMIENTO',
+        descripcion: 'Escritora y pensadora que defendió el derecho de las mujeres al estudio y al desarrollo intelectual mediante el pensamiento crítico.',
+        botonTexto: 'Abrir página de Sor Juana Inés',
+        botonUrl: 'sorjuana.html'
+      },
+      {
+        fondoImagen: 'slider/slide5.jpg',
+        linea1: 'Justicia y equidad',
+        linea2: 'Rigoberta Menchú',
+        destacado: 'DEFENSA DE LOS DERECHOS HUMANOS\nY JUSTICIA PARA LOS PUEBLOS INDÍGENAS',
+        descripcion: 'Premio Nobel de la Paz 1992 cuyo liderazgo democrático, resiliente y transformador trascendió fronteras en favor de la paz y la igualdad.',
+        botonTexto: 'Abrir página de Rigoberta Menchú',
+        botonUrl: 'rigoberta.html'
+      },
+      {
+        fondoImagen: 'slider/slide6.jpg',
+        linea1: 'Liderazgo Intelectual y Ético',
+        linea2: 'Hipatia de Alejandría',
+        destacado: 'SÍMBOLO HISTÓRICO DEL PENSAMIENTO\nRACIONAL LIBRE Y LA INTEGRIDAD MORAL',
+        descripcion: 'Filósofa, matemática y astrónoma neoplatónica; directora de la escuela filosófica alejandrina y guía mediante la indagación racional.',
+        botonTexto: 'Abrir página de Hipatia',
+        botonUrl: 'hipatia.html'
+      },
+      {
+        fondoImagen: 'slider/slide7.jpg',
+        linea1: 'Pionera de la ciencia en Iberoamérica',
+        linea2: 'Antonia Navarro Huezo',
+        destacado: 'ABRIENDO CAMINOS Y DEMOSTRANDO QUE\nEL TALENTO CIENTÍFICO NO TIENE GÉNERO',
+        descripcion: 'Ingeniera topográfica, científica y maestra salvadoreña. Primera mujer graduada de ingeniería en Iberoamérica y referente de liderazgo transformacional.',
+        botonTexto: 'Abrir página de Antonia Navarro',
+        botonUrl: 'antonia.html'
+      },
+      {
+        fondoImagen: 'slider/slide8.jpg',
+        linea1: 'Transformación universitaria y salud pública',
+        linea2: 'María Isabel Rodríguez',
+        destacado: 'HEROÍNA DE LA SALUD PÚBLICA DE LAS\nAMÉRICAS Y PRIMERA RECTORA DE LA UES',
+        descripcion: 'Médica, docente e investigadora salvadoreña que transformó la educación superior y la salud pública bajo un enfoque de derechos y equidad.',
+        botonTexto: 'Abrir página de María Isabel Rodríguez',
+        botonUrl: 'mariaisabel.html'
+      }
+    ];
+
+    let currentSlide = 0;
+    let slideInterval = null;
+
+    function renderSlide() {
+      const s = slides[currentSlide];
+      
+      const bgImg = document.getElementById('heroBgImage');
+      bgImg.style.display = 'block';
+      bgImg.src = s.fondoImagen;
+
+      const container = document.getElementById('heroSliderContent');
+      container.innerHTML = `
+        <div class="w-full max-w-3xl space-y-5 slide-fade">
+          <div class="font-heading leading-tight">
+            <p class="text-2xl sm:text-3xl md:text-4xl font-normal text-white/95 drop-shadow-xs">${s.linea1}</p>
+            <p class="text-2xl sm:text-3xl md:text-4xl font-bold text-white drop-shadow-xs">${s.linea2}</p>
+          </div>
+
+          <h1 class="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-black text-[#facc15] uppercase leading-snug whitespace-pre-line tracking-tight drop-shadow-sm">
+            ${s.destacado}
+          </h1>
+
+          <div class="w-48 h-1 bg-[#14b8a6] rounded-full my-2"></div>
+
+          <p class="text-sm sm:text-base md:text-lg text-white max-w-xl leading-relaxed drop-shadow-md min-h-[5.25rem]">
+            ${s.descripcion}
+          </p>
+
+          <div class="pt-3">
+            <a
+              href="${s.botonUrl}"
+              class="inline-block bg-[#14b8a6] hover:bg-[#0d9488] text-white font-bold text-xs sm:text-sm px-6 py-3.5 rounded-sm shadow-lg transition"
+            >
+              ${s.botonTexto}
+            </a>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('heroDots').innerHTML = slides.map((_, i) => `
+        <button
+          onclick="goSlide(${i})"
+          aria-label="Diapositiva ${i + 1}"
+          class="w-3 h-3 rounded-full transition ${
+            i === currentSlide ? 'bg-white scale-110' : 'bg-transparent border-2 border-white/70 hover:border-white'
+          }"
+        ></button>
+      `).join('');
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      renderSlide();
+      resetAutoSlide();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      renderSlide();
+      resetAutoSlide();
+    }
+
+    function goSlide(idx) {
+      currentSlide = idx;
+      renderSlide();
+      resetAutoSlide();
+    }
+
+    function resetAutoSlide() {
+      clearInterval(slideInterval);
+      slideInterval = setInterval(() => {
+        currentSlide = (currentSlide + 1) % slides.length;
+        renderSlide();
+      }, 6500);
+    }
+
+    renderSlide();
+    resetAutoSlide();
+  </script>
+</body>
+</html>

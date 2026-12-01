@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sor Juana Inés de la Cruz — Portal de Mujeres lideresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .slide-fade {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- 1. TOP BAR BLANCA CORPORATIVA -->
+  <div class="bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-heading font-extrabold text-xl md:text-2xl text-[#1e3a8a] tracking-tight">lideresas</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Portal Web</span>
+          </div>
+          <p class="text-[11px] font-semibold text-[#2575e6] italic -mt-0.5">inspiramos liderazgo y servicio</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">🎓</span>
+          <span>Master en Docencia Universitaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. BARRA DE NAVEGACIÓN AZUL REY -->
+  <header class="sticky top-0 z-40 bg-[#2575e6] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <nav class="flex items-center gap-5 text-xs md:text-sm font-semibold">
+        <a href="index.html" class="text-white/90 hover:text-white transition">← Inicio</a>
+      </nav>
+
+      <!-- Herramientas de exposición -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          onclick="downloadPPTX()"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          ⬇ PPTX
+        </button>
+        <button
+          onclick="openPresentation()"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          Diapositivas (5)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO CON IMAGEN DE FONDO VISIBLE + INVESTIGADO POR -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#1e40af] text-white">
+    <img
+      src="slider/slide4.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-85"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f2954]/85 via-[#173668]/45 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Columna Izquierda: Título + Investigado por -->
+        <div class="lg:col-span-7 space-y-6">
+          <p class="font-heading text-sm sm:text-base font-semibold uppercase tracking-widest text-blue-100">
+            Una voz que desafió su época
+          </p>
+          <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black text-[#facc15] uppercase leading-tight drop-shadow-xs">
+            Sor Juana Inés de la Cruz
+          </h1>
+          <div class="w-44 h-1 bg-[#14b8a6] rounded-full"></div>
+
+          <!-- APARTADO INVESTIGADO POR -->
+          <div class="inline-flex flex-col sm:flex-row items-center gap-5 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-[#facc15] shadow-xl bg-blue-900 shrink-0 flex items-center justify-center">
+              <img
+                src="fotos/juliana.jpg"
+                onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-3xl text-white\'>JP</span>'"
+                alt="Licda. Juliana Peralta Ibarra"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="text-center sm:text-left">
+              <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#5eead4]">
+                Investigado por:
+              </span>
+              <p class="font-heading text-xl sm:text-2xl font-extrabold text-white mt-1 leading-snug">
+                Licda. Juliana Peralta Ibarra
+              </p>
+              <p class="text-xs sm:text-sm text-blue-100 mt-1">Master en Docencia Universitaria</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Fotografía completa de Sor Juana -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/30 shadow-2xl bg-blue-950/50 p-2 backdrop-blur-xs inline-block">
+            <img
+              src="lider/juana.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-72 h-64 flex items-center justify-center bg-blue-900 text-white font-heading font-bold text-2xl rounded-xl text-center px-4\'>Sor Juana Inés de la Cruz</div>'"
+              alt="Sor Juana Inés de la Cruz"
+              class="w-auto max-w-full max-h-[420px] h-auto object-contain rounded-xl mx-auto block"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTENIDO ACADÉMICO ESTRUCTURADO -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+
+    <section class="bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8 space-y-4">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">★</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">¿Quién fue Sor Juana Inés de la Cruz?</h2>
+      </div>
+      <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+        <strong>Juana Inés de Asbaje y Ramírez Santillana</strong> (nació en 1651 y falleció en 1695, en la Nueva España). Fue una destacada escritora, poeta, dramaturga y pensadora.
+      </p>
+      <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+        <li class="bg-white border border-slate-200 rounded-xl p-4 text-sm text-slate-700">
+          <strong class="text-[#2575e6] block mb-1">Vocación temprana:</strong>
+          Desde niña manifestó un profundo interés por el conocimiento.
+        </li>
+        <li class="bg-white border border-slate-200 rounded-xl p-4 text-sm text-slate-700">
+          <strong class="text-[#2575e6] block mb-1">Producción intelectual:</strong>
+          Desarrolló gran parte de su producción intelectual en el convento de San Jerónimo.
+        </li>
+        <li class="bg-white border border-slate-200 rounded-xl p-4 text-sm text-slate-700">
+          <strong class="text-[#2575e6] block mb-1">Defensa de la mujer:</strong>
+          Defendió el derecho de las mujeres al estudio y al desarrollo intelectual.
+        </li>
+      </ul>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">1</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Sor Juana como Líder Visionaria</h2>
+      </div>
+
+      <div class="p-6 rounded-2xl border-l-4 border-[#2575e6] bg-blue-50/50">
+        <p class="text-base md:text-lg font-semibold text-slate-800">
+          Un liderazgo que moviliza hacia una visión, ofrece dirección y permite imaginar nuevas posibilidades.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-slate-900 bg-[#f5b800] px-3 py-0.5 rounded-full">Pilar 1</span>
+          <h3 class="font-heading font-bold text-slate-900 text-base pt-1">Acceso al Conocimiento</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Imaginó una sociedad en la que las mujeres pudieran acceder al conocimiento.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#14b8a6] px-3 py-0.5 rounded-full">Pilar 2</span>
+          <h3 class="font-heading font-bold text-slate-900 text-base pt-1">Ruptura de Barreras</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Cuestionó las limitaciones intelectuales impuestas a las mujeres.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#2575e6] px-3 py-0.5 rounded-full">Pilar 3</span>
+          <h3 class="font-heading font-bold text-slate-900 text-base pt-1">Palabra Escrita</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Utilizó la escritura como medio para comunicar sus ideas.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#1e3a8a] px-3 py-0.5 rounded-full">Pilar 4</span>
+          <h3 class="font-heading font-bold text-slate-900 text-base pt-1">Trascendencia</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Su pensamiento trascendió las restricciones de su época.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">2</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Características de una Líder Visionaria y su Manifestación</h2>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#2575e6] text-white text-xs md:text-sm uppercase tracking-wider">
+              <th class="py-4 px-6 font-heading font-bold w-1/3">Característica</th>
+              <th class="py-4 px-6 font-heading font-bold">Manifestación en Sor Juana</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm md:text-base">
+            <tr class="hover:bg-slate-50 transition">
+              <td class="py-4 px-6 font-heading font-bold text-[#1e3a8a]">Visión</td>
+              <td class="py-4 px-6 text-slate-700">Imaginar nuevas posibilidades para las mujeres.</td>
+            </tr>
+            <tr class="hover:bg-slate-50 transition">
+              <td class="py-4 px-6 font-heading font-bold text-[#1e3a8a]">Pensamiento crítico</td>
+              <td class="py-4 px-6 text-slate-700">Cuestionar prejuicios y contradicciones.</td>
+            </tr>
+            <tr class="hover:bg-slate-50 transition">
+              <td class="py-4 px-6 font-heading font-bold text-[#1e3a8a]">Autonomía intelectual</td>
+              <td class="py-4 px-6 text-slate-700">Construir conocimiento mediante el estudio.</td>
+            </tr>
+            <tr class="hover:bg-slate-50 transition">
+              <td class="py-4 px-6 font-heading font-bold text-[#1e3a8a]">Perseverancia</td>
+              <td class="py-4 px-6 text-slate-700">Mantener su interés por aprender ante las restricciones.</td>
+            </tr>
+            <tr class="hover:bg-slate-50 transition">
+              <td class="py-4 px-6 font-heading font-bold text-[#1e3a8a]">Comunicación e influencia</td>
+              <td class="py-4 px-6 text-slate-700">Utilizar la escritura para expresar y defender sus ideas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">3</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Vigencia y Conexión con la Actualidad</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border-l-4 border-[#f5b800] bg-slate-50 space-y-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-amber-700">Desafío Cultural</span>
+          <p class="text-sm md:text-base text-slate-700 font-semibold leading-relaxed">
+            Persisten estereotipos sobre las capacidades y los roles de las mujeres.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#2575e6] bg-slate-50 space-y-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-[#2575e6]">Espacios de Liderazgo</span>
+          <p class="text-sm md:text-base text-slate-700 font-semibold leading-relaxed">
+            La participación de las mujeres en espacios de decisión sigue siendo un desafío.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#14b8a6] bg-slate-50 space-y-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-[#0d9488]">Herramientas de Cambio</span>
+          <p class="text-sm md:text-base text-slate-700 font-semibold leading-relaxed">
+            El conocimiento, la educación y la voz propia continúan siendo herramientas de transformación.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-[#2575e6] text-white rounded-2xl p-6 md:p-8 flex flex-col justify-center space-y-3">
+        <p class="text-xs uppercase tracking-widest text-[#facc15] font-extrabold">Redondillas — Sor Juana Inés de la Cruz</p>
+        <blockquote class="font-heading text-base md:text-lg leading-relaxed font-semibold italic">
+          “Hombres necios que acusáis<br/>
+          a la mujer sin razón,<br/>
+          sin ver que sois la ocasión<br/>
+          de lo mismo que culpáis.”
+        </blockquote>
+      </div>
+
+      <div class="bg-[#1e3a8a] text-white rounded-2xl p-6 md:p-8 flex flex-col justify-center space-y-3">
+        <p class="text-xs uppercase tracking-widest text-[#5eead4] font-extrabold">Pensamiento sobre el Estudio</p>
+        <blockquote class="font-heading text-base md:text-lg leading-relaxed font-semibold italic">
+          “Yo no estudio para escribir, ni menos para enseñar, sino sólo por ver si con estudiar ignoro menos.”
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#1e3a8a] text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-100">
+      <p class="font-semibold text-white">Investigado por: Licda. Juliana Peralta Ibarra · Master en Docencia Universitaria</p>
+      <a href="index.html" class="bg-white/15 hover:bg-white/25 text-white font-bold px-4 py-2 rounded-full transition">← Volver al Portal</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DIAPOSITIVAS -->
+  <div id="presentationModal" class="fixed inset-0 z-50 hidden bg-slate-950/95 text-slate-900 flex flex-col justify-between p-3 md:p-5 gap-3">
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-3 text-white shrink-0">
+      <div>
+        <p class="text-xs md:text-sm text-[#facc15] font-bold">Investigado por: Licda. Juliana Peralta Ibarra · Master en Docencia Universitaria</p>
+        <p id="slideIndicator" class="text-sm md:text-base font-bold">Diapositiva 1 de 5</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button onclick="downloadPPTX()" class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          ⬇ Descargar PPTX
+        </button>
+        <button onclick="closePresentation()" class="bg-white/15 hover:bg-white/25 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          Cerrar (Esc)
+        </button>
+      </div>
+    </div>
+
+    <div class="w-[96vw] max-w-[1440px] flex-1 mx-auto bg-white rounded-2xl shadow-2xl p-6 md:p-12 lg:p-14 overflow-y-auto flex flex-col justify-center slide-fade" id="slideContent"></div>
+
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex items-center justify-between text-white shrink-0">
+      <button onclick="prevSlide()" id="prevBtn" class="bg-white/15 hover:bg-white/25 disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        ← Anterior
+      </button>
+      <div class="flex gap-2.5" id="slideDots"></div>
+      <button onclick="nextSlide()" id="nextBtn" class="bg-[#14b8a6] hover:bg-[#0d9488] disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      `
+        <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-14 py-4">
+          <div class="shrink-0 bg-slate-50 p-3 rounded-3xl border-2 border-[#2575e6] shadow-xl flex items-center justify-center">
+            <img
+              src="lider/juana.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-56 h-64 flex items-center justify-center font-heading font-black text-2xl text-[#2575e6] text-center px-3\'>Sor Juana Inés de la Cruz</div>'"
+              alt="Sor Juana Inés de la Cruz"
+              class="w-auto max-w-[260px] md:max-w-[300px] max-h-[360px] h-auto object-contain rounded-2xl"
+            />
+          </div>
+          <div class="space-y-6 text-center md:text-left flex-1">
+            <span class="inline-block text-xs md:text-sm font-bold uppercase tracking-widest text-[#2575e6] bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full">
+              Una voz que desafió su época
+            </span>
+            <h1 class="font-heading text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+              Análisis del Perfil de Lideresa:<br/>
+              <span class="text-[#2575e6]">Sor Juana Inés de la Cruz</span>
+            </h1>
+            <div class="pt-5 border-t border-slate-200">
+              <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 inline-flex items-center gap-4 text-left">
+                <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-[#f5b800] bg-blue-100 shrink-0 flex items-center justify-center shadow">
+                  <img src="fotos/juliana.jpg" onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-xl text-[#2575e6]\'>JP</span>'" alt="Licda. Juliana Peralta Ibarra" class="w-full h-full object-cover object-top" />
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-[#2575e6] font-bold">Investigado por:</p>
+                  <p class="font-heading text-lg md:text-xl font-bold text-slate-800 mt-0.5">Licda. Juliana Peralta Ibarra</p>
+                  <p class="text-xs md:text-sm font-semibold text-slate-500 mt-1">Master en Docencia Universitaria</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Identidad e Historia</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">¿Quién fue Sor Juana Inés de la Cruz?</h2>
+          </div>
+          <div class="flex flex-col md:flex-row items-center gap-6 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+            <img src="lider/sorjuana.jpg" onerror="this.style.display='none'" alt="Sor Juana" class="w-auto max-h-44 rounded-xl object-contain border border-slate-300 shrink-0 shadow-sm" />
+            <p class="text-slate-700 text-lg md:text-xl leading-relaxed">
+              <strong>Juana Inés de Asbaje y Ramírez Santillana</strong> (nació en 1651 y falleció en 1695, en la Nueva España). Escritora, poeta, dramaturga y pensadora.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Vocación Intelectual</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Desde niña manifestó un profundo interés por el conocimiento.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Convento de San Jerónimo</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Desarrolló gran parte de su producción intelectual en el convento de San Jerónimo.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Derecho al Estudio</h3>
+              <p class="text-sm md:text-base text-slate-600 mt-2">Defendió el derecho de las mujeres al estudio y al desarrollo intelectual.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Modelo de Liderazgo</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Sor Juana como Líder Visionaria</h2>
+            <p class="text-base md:text-lg text-slate-600 mt-2">Un liderazgo que moviliza hacia una visión, ofrece dirección y permite imaginar nuevas posibilidades.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 rounded-2xl bg-slate-50 border-l-8 border-[#f5b800]">
+              <p class="text-base md:text-lg font-bold text-slate-800">• Imaginó una sociedad en la que las mujeres pudieran acceder al conocimiento.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border-l-8 border-[#14b8a6]">
+              <p class="text-base md:text-lg font-bold text-slate-800">• Cuestionó las limitaciones intelectuales impuestas a las mujeres.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border-l-8 border-[#2575e6]">
+              <p class="text-base md:text-lg font-bold text-slate-800">• Utilizó la escritura como medio para comunicar sus ideas.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border-l-8 border-[#1e3a8a]">
+              <p class="text-base md:text-lg font-bold text-slate-800">• Su pensamiento trascendió las restricciones de su época.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Cualidades y Acción</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Características de una Líder Visionaria</h2>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-slate-200">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-[#2575e6] text-white text-sm uppercase">
+                  <th class="py-3.5 px-6 font-heading font-bold">Característica</th>
+                  <th class="py-3.5 px-6 font-heading font-bold">Manifestación en Sor Juana</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-base">
+                <tr><td class="py-3.5 px-6 font-bold text-[#1e3a8a]">Visión</td><td class="py-3.5 px-6 text-slate-700">Imaginar nuevas posibilidades para las mujeres.</td></tr>
+                <tr><td class="py-3.5 px-6 font-bold text-[#1e3a8a]">Pensamiento crítico</td><td class="py-3.5 px-6 text-slate-700">Cuestionar prejuicios y contradicciones.</td></tr>
+                <tr><td class="py-3.5 px-6 font-bold text-[#1e3a8a]">Autonomía intelectual</td><td class="py-3.5 px-6 text-slate-700">Construir conocimiento mediante el estudio.</td></tr>
+                <tr><td class="py-3.5 px-6 font-bold text-[#1e3a8a]">Perseverancia</td><td class="py-3.5 px-6 text-slate-700">Mantener su interés por aprender ante las restricciones.</td></tr>
+                <tr><td class="py-3.5 px-6 font-bold text-[#1e3a8a]">Comunicación e influencia</td><td class="py-3.5 px-6 text-slate-700">Utilizar la escritura para expresar y defender sus ideas.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Vigencia y Legado</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Conexión con la Actualidad y Pensamiento</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-base font-bold text-slate-800">• Persisten estereotipos sobre las capacidades y los roles de las mujeres.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-base font-bold text-slate-800">• La participación de las mujeres en espacios de decisión sigue siendo un desafío.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-base font-bold text-slate-800">• El conocimiento, la educación y la voz propia continúan siendo herramientas de transformación.</p>
+            </div>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#2575e6] text-white text-center">
+            <p class="font-heading text-lg md:text-xl italic font-semibold">
+              “Yo no estudio para escribir, ni menos para enseñar, sino sólo por ver si con estudiar ignoro menos.”
+            </p>
+          </div>
+        </div>
+      `
+    ];
+
+    let currentSlide = 0;
+    function openPresentation() { currentSlide = 0; document.getElementById('presentationModal').classList.remove('hidden'); renderSlide(); }
+    function closePresentation() { document.getElementById('presentationModal').classList.add('hidden'); }
+    function renderSlide() {
+      const container = document.getElementById('slideContent');
+      container.classList.remove('slide-fade'); void container.offsetWidth; container.classList.add('slide-fade');
+      container.innerHTML = slides[currentSlide];
+      document.getElementById('slideIndicator').textContent = `Diapositiva ${currentSlide + 1} de ${slides.length}`;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === slides.length - 1;
+      document.getElementById('slideDots').innerHTML = slides.map((_, i) => `<span class="w-3 h-3 rounded-full ${i === currentSlide ? 'bg-[#facc15]' : 'bg-white/30'}"></span>`).join('');
+    }
+    function nextSlide() { if (currentSlide < slides.length - 1) { currentSlide++; renderSlide(); } }
+    function prevSlide() { if (currentSlide > 0) { currentSlide--; renderSlide(); } }
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('presentationModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key === 'Escape') closePresentation();
+    });
+
+    function downloadPPTX() {
+      if (typeof PptxGenJS === 'undefined') return alert('Conéctate a internet para generar el archivo PowerPoint.');
+      const pptx = new PptxGenJS();
+      pptx.layout = 'LAYOUT_16x9';
+      const BLUE = '2575E6', SLATE = '1E293B';
+      const s1 = pptx.addSlide();
+      s1.background = { color: BLUE };
+      s1.addShape(pptx.ShapeType.rect, { x: 0.6, y: 0.6, w: 8.8, h: 4.4, fill: { color: 'FFFFFF' } });
+      s1.addText('Análisis del Perfil de Lideresa:\nSor Juana Inés de la Cruz', { x: 1.0, y: 1.2, w: 8.0, h: 1.4, fontSize: 28, bold: true, color: SLATE });
+      s1.addText('Investigado por: Licda. Juliana Peralta Ibarra · Master en Docencia Universitaria', { x: 1.0, y: 3.3, w: 8.0, h: 0.4, fontSize: 13, bold: true, color: BLUE });
+      pptx.writeFile({ fileName: 'Liderazgo_Sor_Juana_Juliana_Peralta.pptx' });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antonia Navarro Huezo — Portal de Mujeres Lideresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .slide-fade {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- 1. TOP BAR BLANCA CORPORATIVA -->
+  <div class="bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-heading font-extrabold text-xl md:text-2xl text-[#1e3a8a] tracking-tight">Lideresas</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Portal Web</span>
+          </div>
+          <p class="text-[11px] font-semibold text-[#2575e6] italic -mt-0.5">inspiramos liderazgo y servicio</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">🎓</span>
+          <span>Master en Docencia Universitaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. BARRA DE NAVEGACIÓN AZUL REY (SOLO BOTÓN INICIO + HERRAMIENTAS) -->
+  <header class="sticky top-0 z-40 bg-[#2575e6] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <nav class="flex items-center text-xs md:text-sm font-semibold">
+        <a href="index.html" class="text-white hover:text-[#facc15] transition flex items-center gap-1.5">
+          <span>←</span>
+          <span>Inicio</span>
+        </a>
+      </nav>
+
+      <!-- Herramientas de exposición -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          onclick="downloadPPTX()"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          ⬇ PPTX
+        </button>
+        <button
+          onclick="openPresentation()"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          Diapositivas (5)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO CON IMAGEN DE FONDO VISIBLE + INVESTIGADO POR + RETRATO SIN CORTAR -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#1e40af] text-white">
+    <img
+      src="slider/slide7.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-85"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f2954]/85 via-[#173668]/45 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Columna Izquierda: Título + Investigado por -->
+        <div class="lg:col-span-7 space-y-6">
+          <p class="font-heading text-sm sm:text-base font-semibold uppercase tracking-widest text-blue-100">
+            Primera Mujer Graduada de Ingeniería en Iberoamérica
+          </p>
+          <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black text-[#facc15] uppercase leading-tight drop-shadow-xs">
+            Antonia Navarro Huezo
+          </h1>
+          <div class="w-44 h-1 bg-[#14b8a6] rounded-full"></div>
+
+          <!-- APARTADO INVESTIGADO POR -->
+          <div class="inline-flex flex-col sm:flex-row items-center gap-5 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-[#facc15] shadow-xl bg-blue-900 shrink-0 flex items-center justify-center">
+              <img
+                src="fotos/kevin.jpg"
+                onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-3xl text-white\'>KP</span>'"
+                alt="Ing. Kevin Eduardo Pérez Hernández"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="text-center sm:text-left">
+              <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#5eead4]">
+                Investigado por:
+              </span>
+              <p class="font-heading text-xl sm:text-2xl font-extrabold text-white mt-1 leading-snug">
+                Ing. Kevin Eduardo Pérez Hernández
+              </p>
+              <p class="text-xs sm:text-sm text-blue-100 mt-1">Master en Docencia Universitaria</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Fotografía completa de Antonia Navarro Huezo SIN RECORTARSE -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/30 shadow-2xl bg-blue-950/50 p-2 backdrop-blur-xs inline-block">
+            <img
+              src="lider/antonia.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-72 h-64 flex items-center justify-center bg-blue-900 text-white font-heading font-bold text-2xl rounded-xl text-center px-4\'>Antonia Navarro Huezo</div>'"
+              alt="Antonia Navarro Huezo"
+              class="w-auto max-w-full max-h-[420px] h-auto object-contain rounded-xl mx-auto block"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTENIDO ACADÉMICO ESTRUCTURADO -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+
+    <!-- Biografía y Trayectoria -->
+    <section class="bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8 space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">★</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Biografía y Trayectoria: Antonia Navarro Huezo</h2>
+      </div>
+      <p class="text-slate-800 text-base md:text-lg font-bold">
+        San Salvador (1869/1870 – 1891). Ingeniera topográfica, científica y maestra salvadoreña.
+      </p>
+
+      <!-- Cita histórica de la Revista Atenea de la UES -->
+      <div class="bg-white border-l-4 border-[#2575e6] rounded-r-xl p-5 shadow-2xs text-slate-700 text-sm md:text-base leading-relaxed">
+        Antonia Navarro se matriculó en la Facultad de Ingeniería de la Universidad de El Salvador (UES) el 31 de enero de 1887, luego de que el poder ejecutivo aprobara <em>“la disposición del consejo superior de instrucción pública en dispensar a Antonia Navarro los derechos de exámenes correspondientes al tercer curso y Doctoramiento en la Facultad de Ingeniería, ya que lo que le hacía falta a Antonia era presentar la tesis como requisito para graduarse como Doctora en Ingeniería Topográfica”</em>, según especifica la revista educativa <strong>Atenea</strong> de la UES.
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+        <div class="bg-white border border-slate-200 rounded-xl p-4 text-sm md:text-base text-slate-700 shadow-2xs">
+          <strong class="text-[#2575e6] block mb-1">Hito Histórico Nacional y Regional:</strong>
+          Primera mujer con título universitario en El Salvador y Centroamérica (1889).
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 text-sm md:text-base text-slate-700 shadow-2xs">
+          <strong class="text-[#14b8a6] block mb-1">Pionera en Ingeniería:</strong>
+          Primera mujer graduada de ingeniería en Iberoamérica.
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 text-sm md:text-base text-slate-700 shadow-2xs">
+          <strong class="text-amber-600 block mb-1">Investigación Científica:</strong>
+          Tesis doctoral: <em>La luna de las mieses</em> (UES).
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 text-sm md:text-base text-slate-700 shadow-2xs">
+          <strong class="text-[#1e3a8a] block mb-1">Labor Educativa:</strong>
+          Docente en el Instituto Normal de Señoritas y Liceo Salvadoreño.
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 1: TIPO Y MODELO DE LIDERAZGO -->
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">1</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Tipo y Modelo de Liderazgo</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Tipo de Liderazgo -->
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Estilos Ejercidos</span>
+            <h3 class="font-heading font-bold text-slate-900 text-xl mt-0.5">Tipo de Liderazgo</h3>
+          </div>
+          <div class="space-y-3">
+            <div class="p-4 rounded-xl bg-slate-50 border-l-4 border-[#f5b800]">
+              <h4 class="font-heading font-bold text-slate-900 text-base">Ejemplarizante (Timonel)</h4>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                Predica con el ejemplo, rigor académico y excelencia científica.
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border-l-4 border-[#14b8a6]">
+              <h4 class="font-heading font-bold text-slate-900 text-base">Visionario (Orientativo)</h4>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                Visualizó la inclusión femenina en la ciencia.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modelo de Liderazgo -->
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-4 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="border-b border-slate-100 pb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#0d9488]">Fundamento Teórico</span>
+              <h3 class="font-heading font-bold text-slate-900 text-xl mt-0.5">Modelo de Liderazgo</h3>
+            </div>
+            <div class="p-5 rounded-xl bg-blue-50/70 border-l-4 border-[#2575e6] space-y-2">
+              <h4 class="font-heading font-bold text-[#1e3a8a] text-lg">Liderazgo Transformacional (Bernard Bass)</h4>
+              <p class="text-sm md:text-base text-slate-700 leading-relaxed">
+                Desafió el statu quo del siglo XIX mediante estimulación intelectual e influencia idealizada.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 2: HABILIDADES Y CUALIDADES DEL LÍDER -->
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">2</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Habilidades y Cualidades del Líder</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Cualidades -->
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Atributos Personales</span>
+            <h3 class="font-heading font-bold text-slate-900 text-lg mt-0.5">Cualidades</h3>
+          </div>
+          <ul class="space-y-3 text-sm md:text-base text-slate-700">
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              Misión vital de servicio y formación.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              Anhelo de logro ante la adversidad.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              Integridad y rigor científico.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              Inteligencia analítica y asertividad como agente de cambio.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Habilidades -->
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#0d9488]">Competencias Clave</span>
+            <h3 class="font-heading font-bold text-slate-900 text-lg mt-0.5">Habilidades</h3>
+          </div>
+          <ul class="space-y-3 text-sm md:text-base text-slate-700">
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-[#0f766e]">Intelectuales:</strong> Razonamiento, cálculo y astronomía.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-[#0f766e]">Técnicas conceptuales:</strong> Planificación y evaluación.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-[#0f766e]">Sociales:</strong> Empatía y comunicación asertiva.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 3: RESUMEN DE SU LIDERAZGO -->
+    <section class="bg-[#2575e6] text-white rounded-2xl p-6 md:p-8 space-y-3 shadow-md">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#facc15] text-slate-900 font-heading font-bold text-sm flex items-center justify-center">“</span>
+        <h2 class="font-heading text-2xl font-extrabold text-white">Resumen de su Liderazgo</h2>
+      </div>
+      <blockquote class="font-heading text-lg sm:text-xl md:text-2xl leading-relaxed font-semibold text-blue-50 pt-1">
+        “En resumen, su liderazgo no consistió en mandar sobre otros, sino en abrir un camino que antes no existía y demostrar con hechos que el talento científico no tiene género.”
+      </blockquote>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#1e3a8a] text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-100">
+      <p class="font-semibold text-white">Investigado por: Ing. Kevin Eduardo Pérez Hernández · Master en Docencia Universitaria</p>
+      <a href="index.html" class="bg-white/15 hover:bg-white/25 text-white font-bold px-4 py-2 rounded-full transition">← Volver al Portal</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DIAPOSITIVAS -->
+  <div id="presentationModal" class="fixed inset-0 z-50 hidden bg-slate-950/95 text-slate-900 flex flex-col justify-between p-3 md:p-5 gap-3">
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-3 text-white shrink-0">
+      <div>
+        <p class="text-xs md:text-sm text-[#facc15] font-bold">Investigado por: Ing. Kevin Eduardo Pérez Hernández · Master en Docencia Universitaria</p>
+        <p id="slideIndicator" class="text-sm md:text-base font-bold">Diapositiva 1 de 5</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button onclick="downloadPPTX()" class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          ⬇ Descargar PPTX
+        </button>
+        <button onclick="closePresentation()" class="bg-white/15 hover:bg-white/25 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          Cerrar (Esc)
+        </button>
+      </div>
+    </div>
+
+    <div class="w-[96vw] max-w-[1440px] flex-1 mx-auto bg-white rounded-2xl shadow-2xl p-6 md:p-12 lg:p-14 overflow-y-auto flex flex-col justify-center slide-fade" id="slideContent"></div>
+
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex items-center justify-between text-white shrink-0">
+      <button onclick="prevSlide()" id="prevBtn" class="bg-white/15 hover:bg-white/25 disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        ← Anterior
+      </button>
+      <div class="flex gap-2.5" id="slideDots"></div>
+      <button onclick="nextSlide()" id="nextBtn" class="bg-[#14b8a6] hover:bg-[#0d9488] disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      `
+        <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-14 py-4">
+          <div class="shrink-0 bg-slate-50 p-3 rounded-3xl border-2 border-[#2575e6] shadow-xl flex items-center justify-center">
+            <img
+              src="lider/antonia.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-56 h-64 flex items-center justify-center font-heading font-black text-2xl text-[#2575e6] text-center px-3\'>Antonia Navarro Huezo</div>'"
+              alt="Antonia Navarro Huezo"
+              class="w-auto max-w-[260px] md:max-w-[300px] max-h-[360px] h-auto object-contain rounded-2xl"
+            />
+          </div>
+          <div class="space-y-6 text-center md:text-left flex-1">
+            <span class="inline-block text-xs md:text-sm font-bold uppercase tracking-widest text-[#2575e6] bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full">
+              Portal de Mujeres Lideresas
+            </span>
+            <h1 class="font-heading text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+              Liderazgo:<br/>
+              <span class="text-[#2575e6]">Antonia Navarro Huezo</span>
+            </h1>
+            <div class="pt-5 border-t border-slate-200">
+              <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 inline-flex items-center gap-4 text-left">
+                <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-[#f5b800] bg-blue-100 shrink-0 flex items-center justify-center shadow">
+                  <img src="fotos/kevin.jpg" onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-xl text-[#2575e6]\'>KP</span>'" alt="Ing. Kevin Eduardo Pérez Hernández" class="w-full h-full object-cover object-top" />
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-[#2575e6] font-bold">Investigado por:</p>
+                  <p class="font-heading text-lg md:text-xl font-bold text-slate-800 mt-0.5">Ing. Kevin Eduardo Pérez Hernández</p>
+                  <p class="text-xs md:text-sm font-semibold text-slate-500 mt-1">Master en Docencia Universitaria</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-6">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Perfil Histórico</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Biografía y Trayectoria: Antonia Navarro Huezo</h2>
+          </div>
+          <div class="flex flex-col md:flex-row items-center gap-8 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+            <img src="lider/antonia.jpg" onerror="this.style.display='none'" alt="Antonia Navarro Huezo" class="w-auto max-h-56 rounded-xl object-contain border border-slate-300 shrink-0 shadow-sm" />
+            <div class="space-y-3 w-full">
+              <p class="text-lg md:text-xl font-bold text-[#1e3a8a]">
+                San Salvador (1869/1870 – 1891). Ingeniera topográfica, científica y maestra salvadoreña.
+              </p>
+              <p class="text-sm md:text-base text-slate-700 bg-white p-3.5 rounded-xl border-l-4 border-[#2575e6] leading-relaxed">
+                Antonia Navarro se matriculó en la Facultad de Ingeniería de la Universidad de El Salvador (UES) el 31 de enero de 1887, luego de que el poder ejecutivo aprobara “la disposición del consejo superior de instrucción pública en dispensar a Antonia Navarro los derechos de exámenes correspondientes al tercer curso y Doctoramiento en la Facultad de Ingeniería, ya que lo que le hacía falta a Antonia era presentar la tesis como requisito para graduarse como Doctora en Ingeniería Topográfica”, según especifica la revista educativa Atenea de la UES.
+              </p>
+              <ul class="space-y-2 text-sm md:text-base text-slate-700 list-disc list-inside">
+                <li>Primera mujer con título universitario en El Salvador y Centroamérica (1889).</li>
+                <li>Primera mujer graduada de ingeniería en Iberoamérica.</li>
+                <li>Tesis doctoral: <em>La luna de las mieses</em> (UES).</li>
+                <li>Docente en el Instituto Normal de Señoritas y Liceo Salvadoreño.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Enfoque Conceptual</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Tipo y Modelo de Liderazgo</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-[#1e3a8a]">Tipo de Liderazgo</h3>
+              <ul class="space-y-4 text-base md:text-lg text-slate-700">
+                <li><strong>Ejemplarizante (Timonel):</strong> Predica con el ejemplo, rigor académico y excelencia científica.</li>
+                <li><strong>Visionario (Orientativo):</strong> Visualizó la inclusión femenina en la ciencia.</li>
+              </ul>
+            </div>
+            <div class="p-7 rounded-2xl bg-blue-50/70 border-l-8 border-[#2575e6] space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-[#1e3a8a]">Modelo de Liderazgo</h3>
+              <p class="text-base md:text-lg text-slate-700 leading-relaxed">
+                <strong>Liderazgo Transformacional (Bernard Bass):</strong> Desafió el statu quo del siglo XIX mediante estimulación intelectual e influencia idealizada.
+              </p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Competencias Directivas</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Habilidades y Cualidades del Líder</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-[#1e3a8a]">Cualidades</h3>
+              <ul class="space-y-3 text-base md:text-lg text-slate-700 list-disc list-inside">
+                <li>Misión vital de servicio y formación.</li>
+                <li>Anhelo de logro ante la adversidad.</li>
+                <li>Integridad y rigor científico.</li>
+                <li>Inteligencia analítica y asertividad como agente de cambio.</li>
+              </ul>
+            </div>
+            <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+              <h3 class="font-heading font-bold text-2xl text-[#0f766e]">Habilidades</h3>
+              <ul class="space-y-3 text-base md:text-lg text-slate-700">
+                <li><strong>Intelectuales:</strong> Razonamiento, cálculo y astronomía.</li>
+                <li><strong>Técnicas conceptuales:</strong> Planificación y evaluación.</li>
+                <li><strong>Sociales:</strong> Empatía y comunicación asertiva.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Síntesis Final</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Resumen de su Liderazgo</h2>
+          </div>
+          <div class="p-10 rounded-2xl bg-[#2575e6] text-white shadow-xl text-center">
+            <p class="font-heading text-2xl md:text-3xl leading-relaxed font-bold">
+              “En resumen, su liderazgo no consistió en mandar sobre otros, sino en abrir un camino que antes no existía y demostrar con hechos que el talento científico no tiene género.”
+            </p>
+          </div>
+        </div>
+      `
+    ];
+
+    let currentSlide = 0;
+    function openPresentation() { currentSlide = 0; document.getElementById('presentationModal').classList.remove('hidden'); renderSlide(); }
+    function closePresentation() { document.getElementById('presentationModal').classList.add('hidden'); }
+    function renderSlide() {
+      const container = document.getElementById('slideContent');
+      container.classList.remove('slide-fade'); void container.offsetWidth; container.classList.add('slide-fade');
+      container.innerHTML = slides[currentSlide];
+      document.getElementById('slideIndicator').textContent = `Diapositiva ${currentSlide + 1} de ${slides.length}`;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === slides.length - 1;
+      document.getElementById('slideDots').innerHTML = slides.map((_, i) => `<span class="w-3 h-3 rounded-full ${i === currentSlide ? 'bg-[#facc15]' : 'bg-white/30'}"></span>`).join('');
+    }
+    function nextSlide() { if (currentSlide < slides.length - 1) { currentSlide++; renderSlide(); } }
+    function prevSlide() { if (currentSlide > 0) { currentSlide--; renderSlide(); } }
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('presentationModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key === 'Escape') closePresentation();
+    });
+
+    function downloadPPTX() {
+      if (typeof PptxGenJS === 'undefined') return alert('Conéctate a internet para generar el archivo PowerPoint.');
+      const pptx = new PptxGenJS();
+      pptx.layout = 'LAYOUT_16x9';
+      const BLUE = '2575E6', SLATE = '1E293B';
+      const s1 = pptx.addSlide();
+      s1.background = { color: BLUE };
+      s1.addShape(pptx.ShapeType.rect, { x: 0.6, y: 0.6, w: 8.8, h: 4.4, fill: { color: 'FFFFFF' } });
+      s1.addText('Liderazgo:\nAntonia Navarro Huezo', { x: 1.0, y: 1.2, w: 8.0, h: 1.4, fontSize: 28, bold: true, color: SLATE });
+      s1.addText('Investigado por: Ing. Kevin Eduardo Pérez Hernández · Master en Docencia Universitaria', { x: 1.0, y: 3.3, w: 8.0, h: 0.4, fontSize: 13, bold: true, color: BLUE });
+      pptx.writeFile({ fileName: 'Liderazgo_Antonia_Navarro_Kevin_Perez.pptx' });
+    }
+  </script>
+</body>
+</html>

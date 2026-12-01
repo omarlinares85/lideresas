@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rigoberta Menchú — Portal de Mujeres Lideresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .slide-fade {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- 1. TOP BAR BLANCA CORPORATIVA -->
+  <div class="bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div>
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-heading font-extrabold text-xl md:text-2xl text-[#1e3a8a] tracking-tight">Lideresas</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2575e6]">Portal Web</span>
+          </div>
+          <p class="text-[11px] font-semibold text-[#2575e6] italic -mt-0.5">inspiramos liderazgo y servicio</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-full bg-blue-50 text-[#2575e6] flex items-center justify-center font-bold">🎓</span>
+          <span>Master en Docencia Universitaria</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. BARRA DE NAVEGACIÓN AZUL REY (SOLO BOTÓN INICIO + HERRAMIENTAS) -->
+  <header class="sticky top-0 z-40 bg-[#2575e6] text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <nav class="flex items-center text-xs md:text-sm font-semibold">
+        <a href="index.html" class="text-white hover:text-[#facc15] transition flex items-center gap-1.5">
+          <span>←</span>
+          <span>Inicio</span>
+        </a>
+      </nav>
+
+      <!-- Herramientas de exposición -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          onclick="downloadPPTX()"
+          class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          ⬇ PPTX
+        </button>
+        <button
+          onclick="openPresentation()"
+          class="bg-[#4da6ff] hover:bg-[#3898ff] text-white font-bold text-xs px-4 py-2 rounded-full shadow-sm transition"
+        >
+          Diapositivas (5)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO CON IMAGEN DE FONDO VISIBLE + INVESTIGADO POR + RETRATO SIN CORTAR -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#1d4ed8] via-[#2563eb] to-[#1e40af] text-white">
+    <img
+      src="slider/slide5.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-85"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f2954]/85 via-[#173668]/45 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Columna Izquierda: Título + Investigado por -->
+        <div class="lg:col-span-7 space-y-6">
+          <p class="font-heading text-sm sm:text-base font-semibold uppercase tracking-widest text-blue-100">
+            Liderazgo Social, Comunitario y Transformador
+          </p>
+          <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-black text-[#facc15] uppercase leading-tight drop-shadow-xs">
+            Rigoberta Menchú
+          </h1>
+          <div class="w-44 h-1 bg-[#14b8a6] rounded-full"></div>
+
+          <!-- APARTADO INVESTIGADO POR -->
+          <div class="inline-flex flex-col sm:flex-row items-center gap-5 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-4 border-[#facc15] shadow-xl bg-blue-900 shrink-0 flex items-center justify-center">
+              <img
+                src="fotos/jericka.jpg"
+                onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-3xl text-white\'>JL</span>'"
+                alt="Licda. Jericka Yamileth Lúe"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="text-center sm:text-left">
+              <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-[#5eead4]">
+                Investigado por:
+              </span>
+              <p class="font-heading text-xl sm:text-2xl font-extrabold text-white mt-1 leading-snug">
+                Licda. Jericka Yamileth Lúe de Hernández
+              </p>
+              <p class="text-xs sm:text-sm text-blue-100 mt-1">Master en Docencia Universitaria</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Fotografía completa de Rigoberta Menchú SIN RECORTARSE -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/30 shadow-2xl bg-blue-950/50 p-2 backdrop-blur-xs inline-block">
+            <img
+              src="lider/rigoberta.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-72 h-64 flex items-center justify-center bg-blue-900 text-white font-heading font-bold text-2xl rounded-xl text-center px-4\'>Rigoberta Menchú</div>'"
+              alt="Rigoberta Menchú"
+              class="w-auto max-w-full max-h-[420px] h-auto object-contain rounded-xl mx-auto block"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTENIDO ACADÉMICO ESTRUCTURADO -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+
+    <!-- Reseña Biográfica -->
+    <section class="bg-slate-50 rounded-2xl border border-slate-200 p-6 md:p-8 space-y-4">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">★</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Reseña Biográfica y Trayectoria</h2>
+      </div>
+      <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+        <strong>Rigoberta Menchú</strong> es una líder indígena guatemalteca, defensora de los derechos humanos, promotora de la justicia social y de los derechos de los pueblos indígenas. Recibió el <strong>Premio Nobel de la Paz en 1992</strong> por su trabajo en favor de la justicia social y la reconciliación etnocultural basada en el respeto a los derechos de los pueblos indígenas.
+      </p>
+      <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+        Su trayectoria constituye un ejemplo de <strong>liderazgo social, comunitario y transformador</strong>, porque utilizó su voz, experiencia y reconocimiento internacional para visibilizar las condiciones de desigualdad, discriminación y exclusión que enfrentaban los pueblos indígenas, particularmente en Guatemala.
+      </p>
+    </section>
+
+    <!-- ÍTEM 1: TIPOS DE LIDERAZGO -->
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">1</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Tipos de Liderazgo</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-slate-900 bg-[#f5b800] px-3 py-0.5 rounded-full">01 · Representación</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Democrático</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Porque su trabajo se ha orientado a representar las necesidades de las comunidades indígenas, promover la participación colectiva y defender el derecho de los pueblos a expresar sus demandas.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#14b8a6] px-3 py-0.5 rounded-full">02 · Conciencia Social</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Transformacional</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Ha utilizado su reconocimiento y capacidad de influencia para promover cambios en la conciencia social y defender los derechos de los pueblos indígenas.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
+          <span class="inline-block text-xs font-bold text-white bg-[#2575e6] px-3 py-0.5 rounded-full">03 · Futuro y Paz</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Liderazgo Visionario</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Comunica una visión de futuro basada en la justicia, la paz, la igualdad y el respeto a la diversidad cultural.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 2: CUALIDADES -->
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">2</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Cualidades</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-2xl border-l-4 border-[#2575e6] bg-slate-50 space-y-2">
+          <h3 class="font-heading font-bold text-slate-900 text-lg">Resiliencia</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Capacidad para afrontar experiencias de violencia, discriminación y adversidad, manteniendo su compromiso con la defensa de los derechos humanos.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#14b8a6] bg-slate-50 space-y-2">
+          <h3 class="font-heading font-bold text-slate-900 text-lg">Empatía</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Sensibilidad ante las necesidades, sufrimientos y dificultades de las comunidades indígenas y otros grupos vulnerables.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#f5b800] bg-slate-50 space-y-2">
+          <h3 class="font-heading font-bold text-slate-900 text-lg">Compromiso social</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Disposición para trabajar en favor de la justicia, la igualdad y el bienestar colectivo.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border-l-4 border-[#1e3a8a] bg-slate-50 space-y-2">
+          <h3 class="font-heading font-bold text-slate-900 text-lg">Perseverancia</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Constancia en la defensa de los derechos de los pueblos indígenas y en la búsqueda de la paz.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 3: HABILIDADES -->
+    <section class="space-y-5">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#2575e6] text-white font-heading font-bold text-sm flex items-center justify-center">3</span>
+        <h2 class="font-heading text-2xl font-extrabold text-slate-900">Habilidades</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1d4ed8]">Habilidad 1</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Comunicación efectiva</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Expresa y transmite las demandas de los pueblos indígenas en espacios nacionales e internacionales.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1d4ed8]">Habilidad 2</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Oratoria</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Comunica sus ideas y reivindicaciones ante organismos internacionales y diferentes sectores sociales.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-[#0f766e]">Habilidad 3</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Negociación y diálogo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Participa en procesos de diálogo y promueve mecanismos de reconciliación y construcción de paz.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-[#0f766e]">Habilidad 4</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Trabajo en equipo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Impulsa iniciativas con organizaciones sociales y comunidades indígenas.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2 md:col-span-2 lg:col-span-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">Habilidad 5</span>
+          <h3 class="font-heading font-bold text-slate-900 text-lg pt-1">Pensamiento crítico</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Visibiliza las desigualdades estructurales, la discriminación y las relaciones de exclusión.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÍTEM 4: CONCLUSIÓN -->
+    <section class="bg-[#2575e6] text-white rounded-2xl p-6 md:p-8 space-y-4 shadow-md">
+      <div class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-lg bg-[#facc15] text-slate-900 font-heading font-bold text-sm flex items-center justify-center">✓</span>
+        <h2 class="font-heading text-2xl font-extrabold text-white">Conclusión</h2>
+      </div>
+      <p class="text-sm sm:text-base md:text-lg text-blue-50 leading-relaxed">
+        Rigoberta Menchú representa un modelo de liderazgo que permite comprender que dirigir no significa necesariamente ocupar un cargo de autoridad, sino tener la capacidad de influir positivamente en otras personas, defender principios y promover transformaciones sociales.
+      </p>
+      <p class="text-sm sm:text-base md:text-lg text-blue-50 leading-relaxed">
+        Uno de los aspectos más importantes de su liderazgo es que convirtió su experiencia personal y la realidad de su comunidad en una causa colectiva. Su voz trascendió las fronteras de Guatemala y permitió que las problemáticas de los pueblos indígenas fueran escuchadas en escenarios internacionales.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#1e3a8a] text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-100">
+      <p class="font-semibold text-white">Investigado por: Licda. Jericka Yamileth Lúe · Master en Docencia Universitaria</p>
+      <a href="index.html" class="bg-white/15 hover:bg-white/25 text-white font-bold px-4 py-2 rounded-full transition">← Volver al Portal</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DIAPOSITIVAS -->
+  <div id="presentationModal" class="fixed inset-0 z-50 hidden bg-slate-950/95 text-slate-900 flex flex-col justify-between p-3 md:p-5 gap-3">
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-3 text-white shrink-0">
+      <div>
+        <p class="text-xs md:text-sm text-[#facc15] font-bold">Investigado por: Licda. Jericka Yamileth Lúe · Master en Docencia Universitaria</p>
+        <p id="slideIndicator" class="text-sm md:text-base font-bold">Diapositiva 1 de 5</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button onclick="downloadPPTX()" class="bg-[#f5b800] hover:bg-[#eab308] text-slate-900 text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          ⬇ Descargar PPTX
+        </button>
+        <button onclick="closePresentation()" class="bg-white/15 hover:bg-white/25 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full transition">
+          Cerrar (Esc)
+        </button>
+      </div>
+    </div>
+
+    <div class="w-[96vw] max-w-[1440px] flex-1 mx-auto bg-white rounded-2xl shadow-2xl p-6 md:p-12 lg:p-14 overflow-y-auto flex flex-col justify-center slide-fade" id="slideContent"></div>
+
+    <div class="w-[96vw] max-w-[1440px] mx-auto flex items-center justify-between text-white shrink-0">
+      <button onclick="prevSlide()" id="prevBtn" class="bg-white/15 hover:bg-white/25 disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        ← Anterior
+      </button>
+      <div class="flex gap-2.5" id="slideDots"></div>
+      <button onclick="nextSlide()" id="nextBtn" class="bg-[#14b8a6] hover:bg-[#0d9488] disabled:opacity-30 px-5 py-2.5 rounded-full text-xs md:text-sm font-bold transition">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const slides = [
+      `
+        <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-14 py-4">
+          <div class="shrink-0 bg-slate-50 p-3 rounded-3xl border-2 border-[#2575e6] shadow-xl flex items-center justify-center">
+            <img
+              src="lider/rigoberta.jpg"
+              onerror="this.parentElement.innerHTML='<div class=\'w-56 h-64 flex items-center justify-center font-heading font-black text-2xl text-[#2575e6] text-center px-3\'>Rigoberta Menchú</div>'"
+              alt="Rigoberta Menchú"
+              class="w-auto max-w-[260px] md:max-w-[300px] max-h-[360px] h-auto object-contain rounded-2xl"
+            />
+          </div>
+          <div class="space-y-6 text-center md:text-left flex-1">
+            <span class="inline-block text-xs md:text-sm font-bold uppercase tracking-widest text-[#2575e6] bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full">
+              Portal de Mujeres Lideresas
+            </span>
+            <h1 class="font-heading text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+              Análisis del Perfil de Lideresa:<br/>
+              <span class="text-[#2575e6]">Rigoberta Menchú</span>
+            </h1>
+            <div class="pt-5 border-t border-slate-200">
+              <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 inline-flex items-center gap-4 text-left">
+                <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-[#f5b800] bg-blue-100 shrink-0 flex items-center justify-center shadow">
+                  <img src="fotos/jericka.jpg" onerror="this.parentElement.innerHTML='<span class=\'font-heading font-black text-xl text-[#2575e6]\'>JL</span>'" alt="Licda. Jericka Yamileth Lúe" class="w-full h-full object-cover object-top" />
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-[#2575e6] font-bold">Investigado por:</p>
+                  <p class="font-heading text-lg md:text-xl font-bold text-slate-800 mt-0.5">Licda. Jericka Yamileth Lúe</p>
+                  <p class="text-xs md:text-sm font-semibold text-slate-500 mt-1">Master en Docencia Universitaria</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Biografía y Tipos de Liderazgo</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Rigoberta Menchú · Premio Nobel de la Paz 1992</h2>
+          </div>
+          <div class="flex flex-col md:flex-row items-center gap-6 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+            <img src="lider/rigoberta.jpg" onerror="this.style.display='none'" alt="Rigoberta Menchú" class="w-auto max-h-44 rounded-xl object-contain border border-slate-300 shrink-0 shadow-sm" />
+            <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+              Líder indígena guatemalteca, defensora de los derechos humanos, promotora de la justicia social y de los derechos de los pueblos indígenas. Ejemplo de <strong>liderazgo social, comunitario y transformador</strong>.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Democrático</h3>
+              <p class="text-sm text-slate-600 mt-2">Representa las necesidades de las comunidades indígenas, promueve la participación colectiva y el derecho a expresar sus demandas.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Transformacional</h3>
+              <p class="text-sm text-slate-600 mt-2">Utiliza su reconocimiento y capacidad de influencia para promover cambios en la conciencia social y defender los derechos indígenas.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100">
+              <h3 class="font-heading font-bold text-lg text-[#1e3a8a]">Liderazgo Visionario</h3>
+              <p class="text-sm text-slate-600 mt-2">Comunica una visión de futuro basada en la justicia, la paz, la igualdad y el respeto a la diversidad cultural.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Perfil Humano</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Cualidades de Liderazgo</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-7 rounded-2xl border-l-8 border-[#2575e6] bg-slate-50 space-y-2">
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Resiliencia</h3>
+              <p class="text-base text-slate-600 leading-relaxed">Capacidad para afrontar experiencias de violencia, discriminación y adversidad, manteniendo su compromiso con la defensa de los derechos humanos.</p>
+            </div>
+            <div class="p-7 rounded-2xl border-l-8 border-[#14b8a6] bg-slate-50 space-y-2">
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Empatía</h3>
+              <p class="text-base text-slate-600 leading-relaxed">Sensibilidad ante las necesidades, sufrimientos y dificultades de las comunidades indígenas y otros grupos vulnerables.</p>
+            </div>
+            <div class="p-7 rounded-2xl border-l-8 border-[#f5b800] bg-slate-50 space-y-2">
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Compromiso social</h3>
+              <p class="text-base text-slate-600 leading-relaxed">Disposición para trabajar en favor de la justicia, la igualdad y el bienestar colectivo.</p>
+            </div>
+            <div class="p-7 rounded-2xl border-l-8 border-[#1e3a8a] bg-slate-50 space-y-2">
+              <h3 class="font-heading text-2xl font-bold text-slate-900">Perseverancia</h3>
+              <p class="text-base text-slate-600 leading-relaxed">Constancia en la defensa de los derechos de los pueblos indígenas y en la búsqueda de la paz.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Competencias Clave</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Habilidades Desplegadas</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 class="font-heading font-bold text-xl text-[#1e3a8a]">Comunicación efectiva</h3>
+              <p class="text-sm md:text-base text-slate-600">Expresa y transmite las demandas de los pueblos indígenas en espacios nacionales e internacionales.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 class="font-heading font-bold text-xl text-[#1e3a8a]">Oratoria</h3>
+              <p class="text-sm md:text-base text-slate-600">Comunica sus ideas y reivindicaciones ante organismos internacionales y diferentes sectores sociales.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 class="font-heading font-bold text-xl text-[#1e3a8a]">Negociación y diálogo</h3>
+              <p class="text-sm md:text-base text-slate-600">Participa en procesos de diálogo y promueve mecanismos de reconciliación y construcción de paz.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+              <h3 class="font-heading font-bold text-xl text-[#1e3a8a]">Trabajo en equipo</h3>
+              <p class="text-sm md:text-base text-slate-600">Impulsa iniciativas con organizaciones sociales y comunidades indígenas.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 md:col-span-2">
+              <h3 class="font-heading font-bold text-xl text-[#1e3a8a]">Pensamiento crítico</h3>
+              <p class="text-sm md:text-base text-slate-600">Visibiliza las desigualdades estructurales, la discriminación y las relaciones de exclusión.</p>
+            </div>
+          </div>
+        </div>
+      `,
+      `
+        <div class="space-y-8">
+          <div class="border-b border-slate-200 pb-4">
+            <span class="text-xs md:text-sm font-bold uppercase tracking-wider text-[#2575e6]">Síntesis Final</span>
+            <h2 class="font-heading text-3xl md:text-4xl font-black text-slate-900 mt-1">Conclusión</h2>
+          </div>
+          <div class="p-8 rounded-2xl bg-[#2575e6] text-white space-y-5 shadow-lg">
+            <p class="text-lg md:text-xl leading-relaxed">
+              Rigoberta Menchú representa un modelo de liderazgo que permite comprender que <strong>dirigir no significa necesariamente ocupar un cargo de autoridad</strong>, sino tener la capacidad de influir positivamente en otras personas, defender principios y promover transformaciones sociales.
+            </p>
+            <p class="text-lg md:text-xl leading-relaxed text-blue-100">
+              Convirtió su experiencia personal y la realidad de su comunidad en una causa colectiva. Su voz trascendió las fronteras de Guatemala y permitió que las problemáticas de los pueblos indígenas fueran escuchadas en escenarios internacionales.
+            </p>
+          </div>
+        </div>
+      `
+    ];
+
+    let currentSlide = 0;
+    function openPresentation() { currentSlide = 0; document.getElementById('presentationModal').classList.remove('hidden'); renderSlide(); }
+    function closePresentation() { document.getElementById('presentationModal').classList.add('hidden'); }
+    function renderSlide() {
+      const container = document.getElementById('slideContent');
+      container.classList.remove('slide-fade'); void container.offsetWidth; container.classList.add('slide-fade');
+      container.innerHTML = slides[currentSlide];
+      document.getElementById('slideIndicator').textContent = `Diapositiva ${currentSlide + 1} de ${slides.length}`;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === slides.length - 1;
+      document.getElementById('slideDots').innerHTML = slides.map((_, i) => `<span class="w-3 h-3 rounded-full ${i === currentSlide ? 'bg-[#facc15]' : 'bg-white/30'}"></span>`).join('');
+    }
+    function nextSlide() { if (currentSlide < slides.length - 1) { currentSlide++; renderSlide(); } }
+    function prevSlide() { if (currentSlide > 0) { currentSlide--; renderSlide(); } }
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('presentationModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key === 'Escape') closePresentation();
+    });
+
+    function downloadPPTX() {
+      if (typeof PptxGenJS === 'undefined') return alert('Conéctate a internet para generar el archivo PowerPoint.');
+      const pptx = new PptxGenJS();
+      pptx.layout = 'LAYOUT_16x9';
+      const BLUE = '2575E6', SLATE = '1E293B';
+      const s1 = pptx.addSlide();
+      s1.background = { color: BLUE };
+      s1.addShape(pptx.ShapeType.rect, { x: 0.6, y: 0.6, w: 8.8, h: 4.4, fill: { color: 'FFFFFF' } });
+      s1.addText('Análisis del Perfil de Lideresa:\nRigoberta Menchú', { x: 1.0, y: 1.2, w: 8.0, h: 1.4, fontSize: 28, bold: true, color: SLATE });
+      s1.addText('Investigado por: Licda. Jericka Yamileth Lúe · Master en Docencia Universitaria', { x: 1.0, y: 3.3, w: 8.0, h: 0.4, fontSize: 13, bold: true, color: BLUE });
+      pptx.writeFile({ fileName: 'Liderazgo_Rigoberta_Menchu_Jericka_Lue.pptx' });
+    }
+  </script>
+</body>
+</html>
